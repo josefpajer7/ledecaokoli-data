@@ -1,8 +1,18 @@
 {
- "updated": "2026-11-29T12:52:12.626Z",
+ "updated": "2026-11-30T14:47:29.764Z",
  "source": "https://www.ledecns.cz/cs/mestsky-urad/elektronicka-uredni-deska/aktualni-oznameni.html",
- "total": 50,
+ "total": 51,
  "items": [
+  {
+   "t": "Rozhodnutí - povolení stavby",
+   "from": "2026-11-30",
+   "to": "2026-12-16",
+   "src": "MěÚ Ledeč nad Sázavou",
+   "typ": "Veřejná vyhláška",
+   "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&clanek=49751&slozka=50690&xsekce=49709&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&detail_claim=307960&",
+   "tag": "Oznámení",
+   "cls": ""
+  },
   {
    "t": "Rozhodnutí - povolení stavby",
    "from": "2026-11-25",
