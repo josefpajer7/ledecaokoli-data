@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-30T14:47:29.764Z",
+ "updated": "2026-12-01T22:08:15.505Z",
  "source": "https://www.ledecns.cz/cs/mestsky-urad/elektronicka-uredni-deska/aktualni-oznameni.html",
- "total": 51,
+ "total": 49,
  "items": [
   {
    "t": "Rozhodnutí - povolení stavby",
@@ -54,32 +54,12 @@
    "cls": "m"
   },
   {
-   "t": "Záměr výpůjčky místnosti",
-   "from": "2026-11-13",
-   "to": "2026-11-30",
-   "src": "MěÚ Ledeč nad Sázavou",
-   "typ": "Oznámení",
-   "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&clanek=49751&slozka=50690&xsekce=49709&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&detail_claim=306688&",
-   "tag": "Majetek",
-   "cls": "m"
-  },
-  {
    "t": "Vyhlášení konkursního řízení na vedoucí pracovní místo ředitele/ředitelky Školní jídelny Kutná Hora",
    "from": "2026-11-11",
    "to": "2026-12-02",
    "src": "-----",
    "typ": "Oznámení",
    "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&clanek=49751&slozka=50690&xsekce=49709&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&detail_claim=306559&",
-   "tag": "Oznámení",
-   "cls": ""
-  },
-  {
-   "t": "Upozornění k odstranění a okleštění stromoví a jiných porostů",
-   "from": "2026-10-22",
-   "to": "2026-11-30",
-   "src": "ČEZ Distribuce, a. s.",
-   "typ": "Oznámení",
-   "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&clanek=49751&slozka=50690&xsekce=49709&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&detail_claim=304685&",
    "tag": "Oznámení",
    "cls": ""
   },
