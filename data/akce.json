@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:08:14.401Z",
+ "updated": "2026-12-03T03:21:43.211Z",
  "source": "https://www.ledecsko.cz/akce/",
  "items": [
   {
@@ -46,13 +46,6 @@
    "e": "2027-01-06",
    "run": 1,
    "url": "https://www.ledecsko.cz/event/betlemy/"
-  },
-  {
-   "t": "Vyrábění v knihovně",
-   "p": "Městská knihovna",
-   "s": "2026-12-02",
-   "h": "7:30",
-   "url": "https://www.ledecsko.cz/event/vyrabeni-v-knihovne/"
   },
   {
    "t": "Grátis: Den otevřených dveří",
@@ -104,13 +97,6 @@
    "s": "2026-12-05",
    "h": "17:00",
    "url": "https://www.ledecsko.cz/event/adventni-koncert-diogenes/"
-  },
-  {
-   "t": "Mezigenerační multimediální dílny: Tvorba vánočního přání a novoročenky",
-   "p": "ZUŠ Ledeč nad Sázavou, Nádražní 231",
-   "s": "2026-12-06",
-   "h": "10:00",
-   "url": "https://www.ledecsko.cz/event/mezigeneracni-multimedialni-dilny-tvorba-vanocniho-prani-a-novorocenky/"
   },
   {
    "t": "2. Adventní koncert",
@@ -174,6 +160,13 @@
    "s": "2026-12-17",
    "h": "17:00",
    "url": "https://www.ledecsko.cz/event/prednaska-psychologie-a-vyuka-jazyku/"
+  },
+  {
+   "t": "Vánoční koncert dechového orchestru",
+   "p": "Sál gymnázia a v KD Bojiště",
+   "s": "2026-12-19",
+   "h": "14:00",
+   "url": "https://www.ledecsko.cz/event/vanocni-koncert-dechoveho-orchestru/"
   },
   {
    "t": "Betlémské světlo",
