@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-04T04:56:04.234Z",
- "today": "2026-12-04",
+ "updated": "2026-12-05T12:50:55.371Z",
+ "today": "2026-12-05",
  "sources": {
   "akce": {
    "ok": true,
-   "lastSuccess": "2026-12-04T04:56:04.234Z",
-   "count": 28,
+   "lastSuccess": "2026-12-05T12:50:55.371Z",
+   "count": 26,
    "method": "api",
    "warnings": []
   },
   "deska": {
    "ok": true,
-   "lastSuccess": "2026-12-04T04:56:04.234Z",
-   "count": 8,
-   "total": 49
+   "lastSuccess": "2026-12-05T12:50:55.371Z",
+   "count": 9,
+   "total": 50
   },
   "aktuality": {
    "ok": true,
-   "lastSuccess": "2026-12-04T04:56:04.234Z",
+   "lastSuccess": "2026-12-05T12:50:55.371Z",
    "count": 12
   }
  }

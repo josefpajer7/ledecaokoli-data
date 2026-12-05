@@ -1,8 +1,18 @@
 {
- "updated": "2026-12-04T04:56:03.425Z",
+ "updated": "2026-12-05T12:50:54.351Z",
  "source": "https://www.ledecns.cz/cs/mestsky-urad/elektronicka-uredni-deska/aktualni-oznameni.html",
- "total": 49,
+ "total": 50,
  "items": [
+  {
+   "t": "Aktualizace regionální surovinové politiky Kraje Vysočina",
+   "from": "2026-12-04",
+   "to": "2026-12-24",
+   "src": "Krajský úřad kraje Vysočina",
+   "typ": "Ostatní",
+   "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&clanek=49751&slozka=50690&xsekce=49709&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&detail_claim=308534&",
+   "tag": "Oznámení",
+   "cls": ""
+  },
   {
    "t": "Vyhlášení nálezu - bezdrátová sluchátka",
    "from": "2026-12-02",
