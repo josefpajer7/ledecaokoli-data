@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-06T12:48:49.810Z",
+ "updated": "2026-12-07T14:32:50.145Z",
  "source": "https://www.ledecns.cz/redakce/index.php?lanG=cs&portal=2179&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&subakce=news&",
  "items": [
+  {
+   "t": "Vánoční provoz Městské knihovny",
+   "date": "2026-12-07",
+   "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&portal=2179&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&subakce=news&#akt1714297",
+   "cat": ""
+  },
+  {
+   "t": "Uzavření sběrného dvora - 7.12.2026",
+   "date": "2026-12-07",
+   "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&portal=2179&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&subakce=news&#akt1714281",
+   "cat": "urad"
+  },
   {
    "t": "Oznámení o dočasném uzavření separačního stanoviště na bioodpad",
    "date": "2026-12-03",
@@ -61,18 +73,6 @@
    "date": "2026-11-04",
    "url": "https://www.ledecns.cz/cs/clanky/odstavka-elektriny-26.html",
    "cat": "site"
-  },
-  {
-   "t": "Změna jízdního řádu linky 603230 od 13.12.2026",
-   "date": "2026-11-03",
-   "url": "https://www.ledecns.cz/cs/clanky/zmena-jizdniho-radu-linky-603230-od-13-12-2026.html",
-   "cat": ""
-  },
-  {
-   "t": "Změna jízdního řádu linky 603241 od 13.12.2026",
-   "date": "2026-11-03",
-   "url": "https://www.ledecns.cz/cs/clanky/zmena-jizdniho-radu-linky-603241-od-13-12-2026.html",
-   "cat": ""
   }
  ]
 }

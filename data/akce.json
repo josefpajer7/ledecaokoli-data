@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:48:48.103Z",
+ "updated": "2026-12-07T14:32:44.735Z",
  "source": "https://www.ledecsko.cz/akce/",
  "items": [
   {
@@ -146,6 +146,29 @@
    "s": "2026-12-27",
    "h": "8:00",
    "url": "https://www.ledecsko.cz/event/8-pochod-krajem-povesti-eduarda-doubka/"
+  },
+  {
+   "t": "Teen & mama wellness",
+   "p": "Intex Aréna",
+   "s": "2027-01-02",
+   "h": "13:00",
+   "e": "2027-01-03",
+   "url": "https://www.ledecsko.cz/event/teen-mama-wellness/"
+  },
+  {
+   "t": "Hudbou k sobě",
+   "p": "Intex Aréna",
+   "s": "2027-01-02",
+   "h": "16:00",
+   "url": "https://www.ledecsko.cz/event/hudbou-k-sobe/"
+  },
+  {
+   "t": "Přespávačka",
+   "p": "Intex Aréna",
+   "s": "2027-01-16",
+   "h": "17:00",
+   "e": "2027-01-17",
+   "url": "https://www.ledecsko.cz/event/prespavacka/"
   },
   {
    "t": "Divadlo: Budoucí tchýně",
