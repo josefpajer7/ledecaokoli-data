@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:32:44.735Z",
+ "updated": "2026-12-08T15:05:54.852Z",
  "source": "https://www.ledecsko.cz/akce/",
  "items": [
   {
@@ -127,6 +127,13 @@
    "url": "https://www.ledecsko.cz/event/vanocni-koncert-dechoveho-orchestru/"
   },
   {
+   "t": "Betlémské světlo v Posázaví",
+   "p": "Vlakové nádraží",
+   "s": "2026-12-19",
+   "h": "9:04",
+   "url": "https://www.ledecsko.cz/event/betlemske-svetlo-v-posazavi/"
+  },
+  {
    "t": "Betlémské světlo",
    "p": "Husův sbor",
    "s": "2026-12-23",
@@ -139,6 +146,15 @@
    "s": "2026-12-24",
    "h": "21:00",
    "url": "https://www.ledecsko.cz/event/vii-vytrubovani-vanocnich-koled/"
+  },
+  {
+   "t": "Silový trénink pro seniory",
+   "p": "Intex Aréna",
+   "s": "2026-12-25",
+   "h": "od 10:00",
+   "e": "2027-01-29",
+   "run": 1,
+   "url": "https://www.ledecsko.cz/event/silovy-trenink-pro-seniory-2/"
   },
   {
    "t": "8. Pochod krajem pověstí Eduarda Doubka",
@@ -176,6 +192,20 @@
    "s": "2027-01-27",
    "h": "19:00",
    "url": "https://www.ledecsko.cz/event/divadlo-budouci-tchyne/"
+  },
+  {
+   "t": "Maškarní zábava",
+   "p": "Kultruní dům Bojiště",
+   "s": "2027-02-06",
+   "h": "20:00",
+   "url": "https://www.ledecsko.cz/event/maskarni-zabava/"
+  },
+  {
+   "t": "Masopust v Bojišti",
+   "p": "Obec Bojiště",
+   "s": "2027-02-06",
+   "h": "8:00",
+   "url": "https://www.ledecsko.cz/event/masopust-v-bojisti-2/"
   },
   {
    "t": "Večer s Petrem Kostkou a Jaroslavem Satoranským",
