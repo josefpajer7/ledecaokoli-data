@@ -1,8 +1,28 @@
 {
- "updated": "2026-12-08T15:05:56.180Z",
+ "updated": "2026-12-09T17:33:43.240Z",
  "source": "https://www.ledecns.cz/cs/mestsky-urad/elektronicka-uredni-deska/aktualni-oznameni.html",
- "total": 50,
+ "total": 52,
  "items": [
+  {
+   "t": "Záměr pronájmu pozemku",
+   "from": "2026-12-08",
+   "to": "2026-12-24",
+   "src": "MěÚ Ledeč nad Sázavou",
+   "typ": "Oznámení",
+   "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&clanek=49751&slozka=50690&xsekce=49709&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&detail_claim=308760&",
+   "tag": "Majetek",
+   "cls": "m"
+  },
+  {
+   "t": "Záměr pronájmu pozemků",
+   "from": "2026-12-08",
+   "to": "2026-12-24",
+   "src": "MěÚ Ledeč nad Sázavou",
+   "typ": "Oznámení",
+   "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&clanek=49751&slozka=50690&xsekce=49709&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&detail_claim=308746&",
+   "tag": "Majetek",
+   "cls": "m"
+  },
   {
    "t": "Aktualizace regionální surovinové politiky Kraje Vysočina",
    "from": "2026-12-04",
