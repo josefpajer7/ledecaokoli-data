@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T17:33:43.240Z",
+ "updated": "2026-12-10T19:08:21.362Z",
  "source": "https://www.ledecns.cz/cs/mestsky-urad/elektronicka-uredni-deska/aktualni-oznameni.html",
- "total": 52,
+ "total": 50,
  "items": [
   {
    "t": "Záměr pronájmu pozemku",
@@ -72,26 +72,6 @@
    "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&clanek=49751&slozka=50690&xsekce=49709&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&detail_claim=307316&",
    "tag": "Úřad",
    "cls": "u"
-  },
-  {
-   "t": "Záměr pronájmu pozemku",
-   "from": "2026-11-23",
-   "to": "2026-12-09",
-   "src": "MěÚ Ledeč nad Sázavou",
-   "typ": "Oznámení",
-   "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&clanek=49751&slozka=50690&xsekce=49709&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&detail_claim=307262&",
-   "tag": "Majetek",
-   "cls": "m"
-  },
-  {
-   "t": "Záměr výpůjčky části pozemku",
-   "from": "2026-11-23",
-   "to": "2026-12-09",
-   "src": "MěÚ Ledeč nad Sázavou",
-   "typ": "Oznámení",
-   "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&clanek=49751&slozka=50690&xsekce=49709&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&detail_claim=307223&",
-   "tag": "Majetek",
-   "cls": "m"
   },
   {
    "t": "Veřejná vyhláška",
