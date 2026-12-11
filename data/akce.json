@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:08:20.215Z",
+ "updated": "2026-12-11T20:22:27.670Z",
  "source": "https://www.ledecsko.cz/akce/",
  "items": [
   {
@@ -57,13 +57,6 @@
    "url": "https://www.ledecsko.cz/event/vanocni-vystava-od-dob-monarchie-az-po-90-leta/"
   },
   {
-   "t": "Vyrábění vánoční ozdoby",
-   "p": "Městská knihovna",
-   "s": "2026-12-10",
-   "h": "15:00",
-   "url": "https://www.ledecsko.cz/event/vyrabeni-vanocni-ozdoby/"
-  },
-  {
    "t": "Česká mše vánoční",
    "p": "Kostel sv. Víta v Zahrádce",
    "s": "2026-12-12",
@@ -118,6 +111,20 @@
    "s": "2026-12-19",
    "h": "9:04",
    "url": "https://www.ledecsko.cz/event/betlemske-svetlo-v-posazavi/"
+  },
+  {
+   "t": "Vánoční koncert LE.FfA.ThA.",
+   "p": "Kostel sv. Petra a Pavla v Ledči nad Sázavou",
+   "s": "2026-12-20",
+   "h": "14:00",
+   "url": "https://www.ledecsko.cz/event/vanocni-koncert-le-ffa-tha/"
+  },
+  {
+   "t": "Vánoční koncert",
+   "p": "kostel Nanebevzetí Panny Marie v Číhošti",
+   "s": "2026-12-22",
+   "h": "18:30",
+   "url": "https://www.ledecsko.cz/event/vanocni-koncert-2/"
   },
   {
    "t": "Betlémské světlo",

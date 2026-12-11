@@ -1,8 +1,18 @@
 {
- "updated": "2026-12-10T19:08:21.362Z",
+ "updated": "2026-12-11T20:22:28.715Z",
  "source": "https://www.ledecns.cz/cs/mestsky-urad/elektronicka-uredni-deska/aktualni-oznameni.html",
- "total": 50,
+ "total": 51,
  "items": [
+  {
+   "t": "Aukční vyhláška",
+   "from": "2026-12-11",
+   "to": "2027-01-12",
+   "src": "ÚZSVM",
+   "typ": "Veřejná vyhláška",
+   "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&clanek=49751&slozka=50690&xsekce=49709&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&detail_claim=308979&",
+   "tag": "Úřad",
+   "cls": "u"
+  },
   {
    "t": "Záměr pronájmu pozemku",
    "from": "2026-12-08",
