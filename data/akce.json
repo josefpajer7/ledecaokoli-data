@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:44:05.897Z",
+ "updated": "2026-12-14T20:18:40.941Z",
  "source": "https://www.ledecsko.cz/akce/",
  "items": [
   {
@@ -57,13 +57,6 @@
    "url": "https://www.ledecsko.cz/event/vanocni-vystava-od-dob-monarchie-az-po-90-leta/"
   },
   {
-   "t": "Vánoční jarmark",
-   "p": "Hrad Ledeč n. S.",
-   "s": "2026-12-13",
-   "h": "11:00",
-   "url": "https://www.ledecsko.cz/event/vanocni-jarmark/"
-  },
-  {
    "t": "3. Adventní koncert",
    "p": "sálek ZUŠ v Nádražní ulici",
    "s": "2026-12-16",
@@ -118,6 +111,15 @@
    "s": "2026-12-23",
    "h": "9:00",
    "url": "https://www.ledecsko.cz/event/betlemske-svetlo-4/"
+  },
+  {
+   "t": "Vánoční veřejné bruslení",
+   "p": "Zimní stadion Ledeč n/S",
+   "s": "2026-12-23",
+   "h": "od 0:00",
+   "e": "2027-01-03",
+   "run": 1,
+   "url": "https://www.ledecsko.cz/event/vanocni-verejne-brusleni/"
   },
   {
    "t": "VII. Vytrubování vánočních koled",

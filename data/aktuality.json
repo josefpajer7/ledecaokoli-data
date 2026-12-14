@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-13T18:44:16.622Z",
+ "updated": "2026-12-14T20:18:42.855Z",
  "source": "https://www.ledecns.cz/redakce/index.php?lanG=cs&portal=2179&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&subakce=news&",
  "items": [
+  {
+   "t": "Omezení provozu Městského úřadu Ledeč nad Sázavou v době vánočních svátků",
+   "date": "2026-12-14",
+   "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&portal=2179&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&subakce=news&#akt1714538",
+   "cat": "urad"
+  },
   {
    "t": "Autobusové jízdní řády platné od 13.12.2026",
    "date": "2026-12-08",
@@ -67,12 +73,6 @@
    "date": "2026-11-09",
    "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&portal=2179&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&subakce=news&#akt1713430",
    "cat": "doprava"
-  },
-  {
-   "t": "Akce pro veřejnost pořádané Nemocnicí Havlíčkův Brod",
-   "date": "2026-11-05",
-   "url": "https://www.ledecns.cz/cs/clanky/akce-pro-verejnost-poradane-nemocnici-havlickuv-brod.html",
-   "cat": ""
   }
  ]
 }
