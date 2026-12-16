@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T23:58:44.881Z",
+ "updated": "2026-12-16T14:59:53.486Z",
  "source": "https://www.ledecns.cz/cs/mestsky-urad/elektronicka-uredni-deska/aktualni-oznameni.html",
- "total": 53,
+ "total": 54,
  "items": [
   {
    "t": "Záměr prodeje pozemků",
@@ -12,6 +12,16 @@
    "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&clanek=49751&slozka=50690&xsekce=49709&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&detail_claim=309282&",
    "tag": "Majetek",
    "cls": "m"
+  },
+  {
+   "t": "Posuzování vlivů na životní prostředí podle zákona č. 100/2001 Sb., o posuzování vlivů na životní prostředí a o změně některých souvisejících zákonů, ve znění pozdějších předpisů – zahájení zjišťovacího řízení ke koncepci „Aktualizace Regionální surovinov",
+   "from": "2026-12-14",
+   "to": "2027-01-01",
+   "src": "Krajský úřad kraje Vysočina",
+   "typ": "Veřejná vyhláška",
+   "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&clanek=49751&slozka=50690&xsekce=49709&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&detail_claim=309434&",
+   "tag": "Oznámení",
+   "cls": ""
   },
   {
    "t": "Vyhlášení nálezu",
