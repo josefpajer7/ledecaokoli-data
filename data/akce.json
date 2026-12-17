@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:59:52.468Z",
+ "updated": "2026-12-17T10:43:28.424Z",
  "source": "https://www.ledecsko.cz/akce/",
  "items": [
   {
@@ -57,25 +57,18 @@
    "url": "https://www.ledecsko.cz/event/vanocni-vystava-od-dob-monarchie-az-po-90-leta/"
   },
   {
-   "t": "3. Adventní koncert",
-   "p": "sálek ZUŠ v Nádražní ulici",
-   "s": "2026-12-16",
-   "h": "17:00",
-   "url": "https://www.ledecsko.cz/event/3-adventni-koncert-2/"
-  },
-  {
-   "t": "Filmové kvízy",
-   "p": "Restaurace U řeky",
-   "s": "2026-12-16",
-   "h": "18:00",
-   "url": "https://www.ledecsko.cz/event/filmove-kvizy-3/"
-  },
-  {
    "t": "Přednáška: Psychologie a výuka jazyků",
    "p": "Městská knihovna",
    "s": "2026-12-17",
    "h": "17:00",
    "url": "https://www.ledecsko.cz/event/prednaska-psychologie-a-vyuka-jazyku/"
+  },
+  {
+   "t": "Maminko, i ty si zasloužíš odpočinek",
+   "p": "Kavárna Kovárna",
+   "s": "2026-12-18",
+   "h": "17:00",
+   "url": "https://www.ledecsko.cz/event/maminko-i-ty-si-zaslouzis-odpocinek/"
   },
   {
    "t": "Vánoční koncert dechového orchestru",
@@ -158,6 +151,13 @@
    "h": "13:00",
    "e": "2027-01-03",
    "url": "https://www.ledecsko.cz/event/teen-mama-wellness/"
+  },
+  {
+   "t": "Novoroční ping-pongový turnaj",
+   "p": "Rybárna v Barborce",
+   "s": "2027-01-02",
+   "h": "13:00",
+   "url": "https://www.ledecsko.cz/event/novorocni-ping-pongovy-turnaj/"
   },
   {
    "t": "Hudbou k sobě",
