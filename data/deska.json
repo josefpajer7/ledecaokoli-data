@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T12:03:42.624Z",
+ "updated": "2027-01-02T11:01:12.234Z",
  "source": "https://www.ledecns.cz/cs/mestsky-urad/elektronicka-uredni-deska/aktualni-oznameni.html",
- "total": 50,
+ "total": 48,
  "items": [
   {
    "t": "Záměr pronájmu části pozemku",
@@ -52,16 +52,6 @@
    "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&clanek=49751&slozka=50690&xsekce=49709&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&detail_claim=309681&",
    "tag": "Majetek",
    "cls": "m"
-  },
-  {
-   "t": "Posuzování vlivů na životní prostředí podle zákona č. 100/2001 Sb., o posuzování vlivů na životní prostředí a o změně některých souvisejících zákonů, ve znění pozdějších předpisů – zahájení zjišťovacího řízení ke koncepci „Aktualizace Regionální surovinov",
-   "from": "2026-12-14",
-   "to": "2027-01-01",
-   "src": "Krajský úřad kraje Vysočina",
-   "typ": "Veřejná vyhláška",
-   "url": "https://www.ledecns.cz/redakce/index.php?lanG=cs&clanek=49751&slozka=50690&xsekce=49709&as4uOriginalDomain=www.ledecns.cz&as4u_protocol=https&detail_claim=309434&",
-   "tag": "Oznámení",
-   "cls": ""
   },
   {
    "t": "Aukční vyhláška",
